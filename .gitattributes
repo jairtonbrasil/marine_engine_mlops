@@ -1,0 +1,2 @@
+# Ignorar notebooks da estatística de linguagem
+notebook/*.ipynb linguist-documentation
